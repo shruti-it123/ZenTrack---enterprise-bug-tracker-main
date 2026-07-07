@@ -1,0 +1,7 @@
+{
+  "name": "ZenTrack - Enterprise Bug Tracker",
+  "description": "A professional-grade issue tracking system inspired by Jira and Linear, featuring Kanban boards, project management, and collaborative workflows.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
